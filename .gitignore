@@ -1,0 +1,11 @@
+x64/
+.vs/
+*.vcxproj.user
+*.exp
+*.lib
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.tlog
+*.log
