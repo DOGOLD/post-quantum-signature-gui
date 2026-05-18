@@ -70,3 +70,17 @@ gongju/
 ## License
 
 MIT License
+
+## 项目声明
+
+**项目名称**：基于NIST标准化的后量子签名算法的系统设计
+
+**项目作者**：Chen LinBin
+
+**作者单位**：暨南大学网络空间安全学院
+
+**开发语言**：C++
+
+**框架**：Qt 6.11.0
+
+**核心技术**：后量子密码学、liboqs、ML-DSA、Falcon、SLH-DSA
